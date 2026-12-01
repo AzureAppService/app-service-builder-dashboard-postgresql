@@ -1,0 +1,10 @@
+components:
+  - name: web
+    role: web
+    platform: nodejs
+    platformVersion: "24"
+    build: npm ci && npm run build
+    run:
+      start: HOSTNAME=0.0.0.0 node server.js
+      port: 8080
+      healthCheckPath: /health
