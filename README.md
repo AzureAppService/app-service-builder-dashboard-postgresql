@@ -2,8 +2,6 @@
 
 A Next.js dashboard for [Azure App Service Builder](https://builder.appservice.azure.com/docs/). It reports paid revenue and order metrics, has two charts, and provides a filterable, paginated order table. Deploy it first, then connect a dedicated Azure Database for PostgreSQL Flexible Server and seed fictional orders. The app starts before the database is configured and shows a setup message instead of dummy data.
 
-[Open the hosted demo](https://northstar-dashboard-pg-js-09e7a95d.app.westus2.builderapps.dev).
-
 ## Run locally
 
 Install Git and Node.js 24 (including npm), then clone the starter or your own fork:
